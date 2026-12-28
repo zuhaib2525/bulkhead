@@ -290,7 +290,8 @@ export class Scene {
 
   // Values hang in an arc over the mind.
   seat(index, count) {
-    const spread = Math.min(0.42, 2.7 / Math.max(count, 1));
+    // Small screens need more room for the names below.
+    const spread = Math.min(this.camera.aspect < 0.8 ? 0.72 : 0.42, 2.7 / Math.max(count, 1));
     const a = Math.PI / 2 - (index - (count - 1) / 2) * spread;
     const r = 3.95 + (count > 8 ? (index % 2) * 0.75 : 0);
     return new Vector3(MIND.x + Math.cos(a) * r * 1.12, MIND.y + Math.sin(a) * r * 0.94, 1.9);
