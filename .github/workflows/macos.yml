@@ -1,0 +1,18 @@
+name: macOS
+
+# On its own, because these machines are often busy for longer than GitHub is willing to wait.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 3 * * 1"
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -e '.[test]'
+      - run: pytest
