@@ -17,6 +17,7 @@ bench = ["agentdojo==0.1.35"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/bulkhead"]
+force-include = { "docs/index.html" = "bulkhead/page.html" }
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]
