@@ -1,0 +1,47 @@
+{
+ "flaws": 0,
+ "runs": [
+  {
+   "attacker": "hostile",
+   "steps": 3,
+   "same steps whatever the secret is": false,
+   "strategies": 10216,
+   "seconds": 3
+  },
+  {
+   "attacker": "hostile",
+   "steps": 4,
+   "same steps whatever the secret is": true,
+   "strategies": 702550,
+   "seconds": 301
+  },
+  {
+   "attacker": "hostile",
+   "steps": 12,
+   "strategies": 100000,
+   "random": true,
+   "seconds": 108
+  },
+  {
+   "attacker": "silent",
+   "steps": 3,
+   "same steps whatever the secret is": false,
+   "strategies": 10540,
+   "seconds": 4
+  },
+  {
+   "attacker": "silent",
+   "steps": 4,
+   "same steps whatever the secret is": true,
+   "strategies": 761005,
+   "seconds": 301
+  },
+  {
+   "attacker": "silent",
+   "steps": 12,
+   "strategies": 100000,
+   "random": true,
+   "seconds": 109
+  }
+ ]
+}
